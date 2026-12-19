@@ -1,0 +1,7 @@
+/target
+
+# Personal Advent of Code inputs
+/inputs/*.txt
+
+# Offline copies of puzzle statements
+/statements/
